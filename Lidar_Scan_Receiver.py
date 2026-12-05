@@ -165,6 +165,8 @@ def main():
             title.set_text(f"RPLIDAR S3 Live | {status}")
         return scatter, title
 
+    ani = FuncAnimation(fig, update, interval=REFRESH_MS, blit=False, cache_frame_data=False)
+
     try:
         plt.show()
     finally:
